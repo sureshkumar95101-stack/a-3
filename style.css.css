@@ -1,0 +1,137 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+body
+{
+    background-image: url('https://images.pexels.com/photos/1133957/pexels-photo-1133957.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+
+}
+#ul,li
+{
+    color: blue;
+}
+.logo
+{
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    border: 2px solid rgb(44, 143, 189);
+    margin-left: 20px;
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+    color: blue;
+    display: flex;
+    justify-content: space-between;
+}
+nav ul li{
+    list-style-type: none;
+    margin: 20px;
+}
+.btn
+{
+    background-color: rgb(26, 13, 209);
+    color: white;
+    padding: 10px;
+    margin-right: 5px;
+    border-radius: 30px;
+}
+#al
+{
+    color: rgb(216, 202, 12);
+}
+#sd1,#sd2,#sd3
+{
+    background-color: rgb(199, 133, 133);
+    border: 1px solid red;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 10px;
+}
+#sd1:hover,#sd2:hover,#sd3:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+
+}
+#about_sec
+{
+    padding: 30px 20px;
+}
+#projects_sec
+{
+    padding: 30px 20px;
+    display: flex;
+    /* yaxis x-axis */
+}
+.id-2
+{
+    color: white;
+}
+.id-3
+{
+    color: blue;
+}
+*
+{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color: rgb(140, 140, 190);
+
+}
+label
+{
+    display: block;
+}
+input[type="text"],input[type="password"],
+input[type="email"],input[type="number"],
+select,input[type="Url"]
+{
+   width: 250px;
+   height: 30px;
+}
+select
+{
+    background-color: aqua;
+}
+form{
+    border-radius: 5px;
+    width: 50%;
+    margin-left: 200px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+header
+{
+    text-align: center;
+}
+.b1
+{
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    padding-right: 40px;
+    border-radius: 20px;
+    border: 1;
+    cursor: pointer;
+
+}
+label span
+{
+    color: red;
+}
+title
+{
+    color: blue;
+}

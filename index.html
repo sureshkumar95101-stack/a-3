@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technician</title>
+    <link rel="stylesheet" href="te.css">
+</head>
+<body>
+    <header class="header-container">
+       <!-- nav bar -->
+    
+
+    <h1>SureshKumar</h1>
+    <div class="hero">
+
+        <nav>
+            <img src="data:image/jpeg;base64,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"
+     class="logo" alt="pic1">
+            <ul>
+                <li><a href="#home_sec">home</a></li>
+                <li><a href="#skills_sec">skills</a></li>
+                <li><a href="#projects_sec">pojects</a></li>
+                <li><a href="#Experience-sec">Experience</a></li>
+                 <li><a href="#content">content</a></li>
+            </ul>
+            <a href="#" class="btn">login</a>
+            
+        </nav>
+        <section class="anti-hero">
+            <h1 class="title"> IT techician</h1>
+            <h1 style="color: blue">Home</h1><br>
+        <p1> <b>hello! I am Sureshkumar! 👋I
+            Hardworking student seeking employment. ready to utilize my skills and passion to further
+            the mission of a company. Technological adept, offering experience with many different social media platforms,office technology programe, 
+            and advance computer skills.bringing forth a positive attitude and the willingness and motivation a learn new program. Highly motivated web developer with a strong technical background and 
+                a passion for building user=centric websites and application.
+            proficient in front-end and back-end technologies, eager to learn and contribute
+        to a collaborative team environment.fluent in english and tamil  </b></p> <br>
+           </div>
+           <div class="id-2">
+            <h1 class="id-3">Skills</h1> <br>
+            <p><b> </b></p>
+            <p><b>MS Word</b></p> 
+            <p><b>Core Java</b></p>
+            <p><b>MicroServices</b></p>
+            <p><b>SQL</b></p>
+            <p><b>Oracle</b></p>
+            <p><b>Java Script</b></p>
+            <p><b>HTML and CSS</b></p>
+            <div class="id-4">
+                <h1 class="id-3">Experience</h1><br>
+                <p><b>5 years of Experience supervisor </b></p>
+                <p><b>1 years of Experience in delivery </b></p>
+                <p><b>6 Months Experience manager</b></p>
+            </div>
+
+
+    </div>
+    <!--project section starts here-->
+    </div>
+    <div id="projects_sec">
+        <h1 id="tit"><u>My projects</u></h1>    
+    </div>
+     
+    <main id="projects_sec">
+
+       
+        <div id="sd1">
+            <h3>HTML</h3>
+            <p>HTML TUTORIALS <br> 
+                html stands for hyper text markup language
+                it is used to desing web pages using marking language. <br> 
+                Hypertext :<br>
+                Refers to the links (hyperlinks) that connect web pagess,allowing users to
+                Navigate the internet.<br>
+                Markup language :<br> Used "tags" to annotate text and define how content
+                (test,images,links,etc.) should be structured and displayed by a web browser.</p> <br>Output <br><br>
+                <a href="#" target="_blank">View projects</a>
+       </div>
+
+        <div id="sd2">
+             <h3>CSS TUTORIALs</h3>
+            <p>Css TUTORIALs <br> 
+                Cascading style sheets, fondly referred to as CSS, is asimply Degigned language intende to simplify
+                the process of marking. <br> Syntax :<br> the basic structure of a css rule, which consists of a selector (the html 
+                elemrnt to be styled) and a declaration block (containing propertied and their values e.g., color:blue.)<br>
+                selectors : <br> various ways to target html elements, including tag names, class names (.my-class),and IDs(#my-id).</p><br>
+                Output <br><br>
+                <a href="#" target="_blank">View projects</a>
+        </div>
+
+        <div id="sd3">
+             <h3>JAVASCRIPT</h3>
+            <p>JavaScriot <br>
+            Javascript is a versatile programming language used foe web develper, server-side 
+            programming, and more. <br> learning it involved progressing throunh basic intermediate,and advanced topics,
+            uilding a solid foundation before tackling complex concepts. </p> <br> Output <br><br>
+                <a href="#" target="_blank">View projects</a>
+             </div>
+              <br><br><br>
+              <div></div>
+              </main>
+        <header id="a1">
+        <h2> <b>Green palace-Resort </b></h2> <br>
+        <p2>Registration form</p2>
+        </div>
+
+    </header>
+     <br>
+           <form>  
+        <label><span>*</span>Firstname:</label>
+        <input type="text" 
+        placeholder="Enter Your Name" required>
+
+        <label><span>*</span>password:</label>
+        <input type="password" title="must contain at least one number and one uppercase and 
+          lowercase letter, and at least 8 or more characters" 
+          pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}" required>
+
+        <label><span>*</span>email:</label>
+        <input type="Email" 
+        pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.(com|org)$" required>
+        <label><span>*</span>content:</label>
+        <input type="number"
+         placeholder="eg: 1234567890" required name="content" maxlength="10">
+        <label><span>*</span>Gender:</label>
+              <input type="radio">male
+              <input type="radio">female
+        <label><span>*</span>Nation:</label>
+              <input type="checkbox">indian
+              <input type="checkbox">foreigner
+        <label><span>*</span>city:</label>
+        <select>
+            <option>choose your city:</option>
+            <option>trichy</option>
+            <option>chennai</option>
+            <option>madurai</option>
+            <option>namakkal</option>
+        </select>
+
+        <label>Range:</label>
+        <input type="range">
+        <label>Url</label>
+        <input type="Url">
+        <label>fav-color</label>
+        <input type="color">
+        <label>Startdate:</label>
+        <input type="date">
+        <label>startTime</label>
+        <input type="Time"><br><br>
+         
+        <input type="Submit" value="Register" class="b1"><br>
+
+        <footer class="footer-container">
+            <div>
+            &copy; Copy rights-2025|MyProfile. All rights reserved.
+        </div>
+        </footer>
+
+
+        </section>
+    </div>
+    </header>
+</body>
+</html>
